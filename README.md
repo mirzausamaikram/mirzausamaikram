@@ -1,5 +1,11 @@
 # 💫 About Me:
-A passionate and aspiring Junior Full-Stack Developer with a focus on creating efficient and scalable web applications. I'm currently expanding my skills with a Higher Diploma in Software Engineering at HKIIT, Hong Kong.<br><br>🔭 I’m currently working on my full-stack projects using PHP and MySQL.<br>🌱 I’m constantly learning new technologies, with a strong interest in becoming a proficient full-stack developer.<br>👯 I’m looking to collaborate on open-source projects or team-based developer challenges.<br>📫 How to reach me: mirzausamaikram@gmail.com<br>⚡ Fun fact: My background in leadership and operations has given me strong teamwork and problem-solving skills.
+A passionate Junior Software Engineer with a focus on building efficient and scalable web applications. I graduated with a Higher Diploma in Software Engineering (Credit) from HKIIT, Hong Kong, in June 2026, with a GPA of 3.30.
+
+🔭 I’m currently working on my portfolio and on small real projects, using Python, FastAPI, Java, and JavaScript.
+🌱 I’m constantly learning new technologies, with a strong interest in AI, APIs, and full-stack development.
+👯 I’m looking to collaborate on open-source projects or team-based developer challenges.
+📫 How to reach me: mirzausamaikram@gmail.com
+⚡ Fun fact: I was a team member on GoodClass.AI in the JPMorgan Career LaunchPad, Summer 2025, and a JPMorgan Gold Prize Winner.
 
 
 ## 🌐 Socials:
