@@ -2,9 +2,13 @@
 A passionate Junior Software Engineer with a focus on building efficient and scalable web applications. I graduated with a Higher Diploma in Software Engineering (Credit) from HKIIT, Hong Kong, in June 2026, with a GPA of 3.30.
 
 🔭 I’m currently working on my portfolio and on small real projects, using Python, FastAPI, Java, and JavaScript.
+<br>
 🌱 I’m constantly learning new technologies, with a strong interest in AI, APIs, and full-stack development.
+<br>
 👯 I’m looking to collaborate on open-source projects or team-based developer challenges.
+<br>
 📫 How to reach me: mirzausamaikram@gmail.com
+<br>
 ⚡ Fun fact: I was a team member on GoodClass.AI in the JPMorgan Career LaunchPad, Summer 2025, and a JPMorgan Gold Prize Winner.
 
 
